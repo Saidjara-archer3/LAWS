@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAWS | AI Warfare & Ethics Research</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top laws-nav">
+        <div class="container">
+            <a class="navbar-brand laws-logo" href="#">LAWS<span>Project</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home" data-key="nav_overview">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#legend" data-key="nav_concepts">Concepts</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cases" data-key="nav_cases">Case Studies</a></li>
+                    <li class="nav-item dropdown ms-lg-3">
+                        <a class="nav-link dropdown-toggle btn-lang" href="#" id="langSelector" role="button" data-bs-toggle="dropdown">
+                            🌐 Language
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="javascript:void(0)" onclick="changeLanguage('en')">English</a></li>
+                            <li><a class="dropdown-item" href="javascript:void(0)" onclick="changeLanguage('es')">Español</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="laws-hero d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 hero-text scroll-reveal">
+                    <h1 class="display-3 fw-bold mb-4" data-key="hero_title">Lethal Autonomous <br>Weapons Systems</h1>
+                    <p class="lead mb-5" data-key="hero_desc">An in-depth analysis of AI integration in military defense and the profound ethical boundaries of automated conflict.</p>
+                    <a href="#legend" class="btn btn-laws-primary" data-key="btn_start">Start Research</a>
+                </div>
+                <div class="col-lg-6 scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1000" 
+                         alt="Military AI" class="img-fluid laws-hero-img shadow-lg" data-key-alt="hero_img_alt">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="legend" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-12 text-center mb-5 scroll-reveal">
+                    <h2 class="fw-bold h1" data-key="legend_title">Understanding LAWS</h2>
+                    <p class="text-muted mx-auto" style="max-width: 700px;" data-key="legend_subtitle">The technological and legal framework defining the future of automated defense.</p>
+                </div>
+                <div class="col-md-4 scroll-reveal">
+                    <div class="p-4 h-100 border-bottom border-primary border-4 bg-light rounded shadow-hover">
+                        <h4 class="fw-bold mb-3" data-key="leg1_h">What are they?</h4>
+                        <p class="small text-muted" data-key="leg1_b">LAWS are weapon systems that can select and engage targets without further intervention by a human operator.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 scroll-reveal">
+                    <div class="p-4 h-100 border-bottom border-primary border-4 bg-light rounded shadow-hover">
+                        <h4 class="fw-bold mb-3" data-key="leg2_h">Sensors & Logic</h4>
+                        <p class="small text-muted" data-key="leg2_b">They use algorithms and sensors (LIDAR, AI-vision) to distinguish between combatants and civilians in real-time.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 scroll-reveal">
+                    <div class="p-4 h-100 border-bottom border-primary border-4 bg-light rounded shadow-hover">
+                        <h4 class="fw-bold mb-3" data-key="leg3_h">Legal Status</h4>
+                        <p class="small text-muted" data-key="leg3_b">Currently, there is no international treaty banning them, but over 30 nations seek a preemptive ban.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cases" class="py-5 bg-light-surface">
+        <div class="container py-5">
+            <div class="text-center mb-5 scroll-reveal">
+                <h2 class="fw-bold h1" data-key="case_title">Field Documentation</h2>
+                <p class="text-muted" data-key="case_desc">Analyzing current deployments of autonomous technology.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 scroll-reveal">
+                    <div class="laws-card-light">
+                        <h3 data-key="card1_title">The Kargu-2 Incident</h3>
+                        <p data-key="card1_text">Exploring the 2020 Libya conflict where autonomous munitions identified targets without human intervention.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 scroll-reveal">
+                    <div class="laws-card-light">
+                        <h3 data-key="card2_title">SGR-A1 Systems</h3>
+                        <p data-key="card2_text">Review of stationary sentry technology used for perimeter defense and sensor-to-shooter cycles.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="analysis" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-6 scroll-reveal">
+                    <h2 class="fw-bold mb-4" data-key="rev_title">Literature Review</h2>
+                    <div class="p-4 border-start border-4 border-primary bg-light rounded shadow-sm">
+                        <p class="text-muted mb-0" data-key="rev_content">Current research focuses on "Meaningful Human Control". Experts argue delegating lethal force to algorithms creates a legal vacuum.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 scroll-reveal">
+                    <h2 class="fw-bold mb-4" data-key="contra_title">Ethical Controversies</h2>
+                    <div class="accordion" id="ethicsAccordion">
+                        <div class="accordion-item mb-3 shadow-sm border">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#c1" data-key="c1_h">Accountability Gap</button>
+                            </h2>
+                            <div id="c1" class="accordion-collapse collapse" data-bs-parent="#ethicsAccordion">
+                                <div class="accordion-body text-muted" data-key="c1_b">International law lacks a framework to prosecute programmers for crimes committed by autonomous systems.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item shadow-sm border">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#c2" data-key="c2_h">Dehumanization</button>
+                            </h2>
+                            <div id="c2" class="accordion-collapse collapse" data-bs-parent="#ethicsAccordion">
+                                <div class="accordion-body text-muted" data-key="c2_b">Reducing decisions of life or death to algorithms removes human empathy from the battlefield.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 text-center bg-light border-top">
+        <p class="text-muted small" data-key="footer_text">&copy; 2026 LAWS Research Project | Developed in Caracas, Venezuela</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
